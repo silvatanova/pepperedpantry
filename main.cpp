@@ -19,32 +19,18 @@ void vector_max() {
     (void)best;
 }
 
-void mod_cycle() {
-    int acc = 0;
-    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
-    (void)acc;
-}
-
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int quiet_summit();
-extern "C" void lucid_meadow();
-extern "C" void placid_ember();
-extern "C" void mellow_beacon();
-extern "C" void clever_thicket();
+extern "C" void cedar_cove();
+extern "C" void hidden_boulder();
+extern "C" void eager_thicket();
+extern "C" void still_haven();
 
 int main() {
     double_value();
     vector_max();
-    mod_cycle();
-    absolute_diff();
-    lucid_meadow();
-    placid_ember();
-    mellow_beacon();
-    clever_thicket();
+    cedar_cove();
+    hidden_boulder();
+    eager_thicket();
+    still_haven();
     return quiet_summit();
 }
