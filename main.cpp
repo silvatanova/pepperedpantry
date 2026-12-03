@@ -19,30 +19,14 @@ void vector_max() {
     (void)best;
 }
 
-void mod_cycle() {
-    int acc = 0;
-    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
-    (void)acc;
-}
-
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int quiet_summit();
-extern "C" void bright_thorn();
-extern "C" void eager_haven();
-extern "C" void silver_kite();
+extern "C" void hidden_orbit();
+extern "C" void subtle_delta();
 
 int main() {
     double_value();
     vector_max();
-    mod_cycle();
-    absolute_diff();
-    bright_thorn();
-    eager_haven();
-    silver_kite();
+    hidden_orbit();
+    subtle_delta();
     return quiet_summit();
 }
